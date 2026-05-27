@@ -1,0 +1,28 @@
+{
+  "name": "rag-backend",
+  "version": "1.0.0",
+  "description": "Used to store rag knowledge data",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node -e \"console.log('No automated tests configured')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikhildhar1992/rag-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nikhildhar1992/rag-backend/issues"
+  },
+  "homepage": "https://github.com/nikhildhar1992/rag-backend#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "openai": "^6.39.0"
+  }
+}

@@ -1,0 +1,14 @@
+# RAG knowledge store
+data/
+data/knowledge-base.json
+
+# Secrets and local environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Dependency and build output
+node_modules/
+dist/
+build/
