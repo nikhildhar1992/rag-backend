@@ -21,6 +21,7 @@
   "homepage": "https://github.com/nikhildhar1992/rag-backend#readme",
   "dependencies": {
     "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "openai": "^6.39.0"
   }
